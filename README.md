@@ -37,7 +37,8 @@ pip install bitsandbytes accelerate
 
 ## 三.系统框架
 
-![系统框架](D:\learning\model\shiyan\实验三\系统框架.png)
+<img width="1477" height="2500" alt="系统框架" src="https://github.com/user-attachments/assets/03677ed9-d8b8-4890-927d-02959afdbf43" />
+
 
 ## 四、系统设计
 
@@ -118,9 +119,9 @@ print("回答：", res["answer"])
 
 ## 六、实验结果
 
-![1](D:\learning\model\shiyan\实验三\1.png)
+<img width="843" height="601" alt="1" src="https://github.com/user-attachments/assets/0d226484-a58e-4791-92e2-0af66afdeca8" />
 
-![2](D:\learning\model\shiyan\实验三\2.png)
+<img width="885" height="606" alt="2" src="https://github.com/user-attachments/assets/ba0322a4-4196-4a4b-9781-7b97fcbcdf03" />
 
 ### 整体指标对比
 
